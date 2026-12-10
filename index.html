@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LLZ的小天地</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header id="home" class="site-header text-center">
+    <div class="container">
+      <h1>LLZ的小天地</h1>
+      <p class="mb-0">我的日常</p>
+    </div>
+  </header>
+
+  <!-- 電腦版顯示橫向選單，手機版收合成漢堡選單 -->
+  <nav class="navbar navbar-expand-md bg-white" aria-label="主要導覽">
+    <div class="container">
+      <a class="navbar-brand" href="#home">LLZ</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#blogNav" aria-controls="blogNav" aria-expanded="false" aria-label="切換導覽選單">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="blogNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">首頁</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">關於我</a></li>
+          <li class="nav-item"><a class="nav-link" href="#hobbies">興趣愛好</a></li>
+          <li class="nav-item"><a class="nav-link" href="#daily">生活日誌</a></li>
+          <li class="nav-item"><a class="nav-link" href="#coding">程式筆記</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">聯絡我</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <main class="container py-4 py-lg-5">
+    <!-- 大螢幕：主要內容 8 欄，個人檔案 4 欄；小螢幕：各佔 12 欄 -->
+    <div class="row g-4 align-items-start">
+      <div class="col-12 col-lg-8">
+        <div class="row g-4">
+          <section class="col-12" aria-labelledby="welcome-title">
+            <div class="card blog-card h-100"><div class="card-body">
+              <h2 id="welcome-title">Welcome to My Little World!</h2>
+              <p>歡迎來到我的個人部落格！這裡沒有什麼特別偉大的故事。</p>
+              <p>有時候分享日常，有時候聊聊興趣。</p>
+              <p class="mb-0">總之，這裡就是我的網路小角落。</p>
+            </div></div>
+          </section>
+
+          <!-- 平板及電腦版並排，手機版上下排列 -->
+          <section id="about" class="col-12 col-md-6">
+            <div class="card blog-card h-100"><div class="card-body">
+              <h2>About Me | 關於我</h2>
+              <article>
+                <h3>嗨，我是LLZ！</h3>
+                <p>目前是一名資訊工程學系的大二學生。每天的生活大概就是上課、寫作業、研究一些感興趣的東西，然後努力不要被Deadline追著跑。</p>
+                <h4>關於我的幾個關鍵字</h4>
+                <ul class="mb-0"><li>大學生</li><li>資訊工程</li><li>探索新事物</li><li>持續學習中</li></ul>
+              </article>
+            </div></div>
+          </section>
+          <section id="hobbies" class="col-12 col-md-6">
+            <div class="card blog-card h-100"><div class="card-body">
+              <h2>My Hobbies | 興趣愛好</h2>
+              <article>
+                <h3>生活不能只有滑手機</h3>
+                <p>除了上課，我也喜歡花時間探索不同的事物。畢竟生活不能永遠只有手機螢幕。</p>
+                <h4>目前想分享的興趣</h4>
+                <ul><li>追星</li><li>益智遊戲</li></ul>
+                <p class="mb-0">未來也會在這裡分享更多關於興趣的文章與照片。</p>
+              </article>
+            </div></div>
+          </section>
+          <section id="daily" class="col-12">
+            <div class="card blog-card"><div class="card-body">
+              <h2>Daily Life | 生活日誌</h2>
+              <div class="row g-3">
+                <div class="col-12 col-md-6"><article class="post h-100">
+                  <header><h3>大二生活：新的挑戰</h3><p class="post-meta"><small><time datetime="2026-10-16">2026/10/16</time> | 分類：大學生活</small></p></header>
+                  <p>不知不覺已經升上大二了。和大一相比，現在開始接觸更多專業科目，作業與課程內容也變得更有挑戰性。</p>
+                  <p>除了學習新的知識，我也希望能夠慢慢找到自己真正感興趣的方向。</p>
+                  <footer><small>標籤：#大學生活 #資工系</small></footer>
+                </article></div>
+                <div class="col-12 col-md-6"><article class="post h-100">
+                  <header><h3>平凡日常，也值得記錄</h3><p class="post-meta"><small>分類：生活隨筆</small></p></header>
+                  <p>生活不一定每天都有特別的事情。有時候只是上課、吃飯、回家，就這樣結束一天。</p>
+                  <p class="mb-0">不過我覺得，把一些小事情記錄下來也滿有意思的。過一段時間再回頭看看，或許會發現自己其實改變了很多。</p>
+                </article></div>
+              </div>
+            </div></div>
+          </section>
+          <section id="coding" class="col-12">
+            <div class="card blog-card"><div class="card-body">
+              <h2>Coding Notes | 程式學習筆記</h2>
+              <article class="post mb-3">
+                <header><h3>我的網頁設計學習之路</h3><p class="post-meta"><small>分類：程式學習 | HTML5</small></p></header>
+                <p>這學期開始接觸網頁前端程式設計，第一個學習的技術就是 HTML。</p>
+                <p>HTML 負責建立網頁的基本結構，透過不同的標籤，可以將文字、圖片、連結與其他內容放進網頁。</p>
+                <h4>目前接觸的 HTML 標籤</h4>
+                <ul><li>&lt;header&gt;：頁首</li><li>&lt;nav&gt;：導覽列</li><li>&lt;main&gt;：主要內容</li><li>&lt;section&gt;：內容區塊</li><li>&lt;article&gt;：獨立文章</li><li>&lt;footer&gt;：頁尾</li></ul>
+                <p class="mb-0">希望之後學會 CSS 和 JavaScript，能讓網站不只有內容，還能擁有更好的外觀與互動效果。</p>
+              </article>
+              <article class="post">
+                <header><h3>寫程式最常遇到的事情</h3><p class="post-meta"><small>分類：程式日常</small></p></header>
+                <p>寫程式的過程中，最常發生的事情之一，就是明明覺得程式碼沒有問題，執行結果卻完全不如預期。</p>
+                <p class="mb-0">有時候找了半天，才發現只是少打一個符號。但這也是學習的一部分。</p>
+              </article>
+            </div></div>
+          </section>
+        </div>
+      </div>
+
+      <aside class="col-12 col-lg-4">
+        <div class="card blog-card profile-card"><div class="card-body">
+          <h2>Profile | 個人小檔案</h2>
+          <ul><li>暱稱：LLZ</li><li>身分：大學生</li><li>科系：資訊工程學系</li><li>年級：二年級</li></ul>
+          <h3>近期的小目標</h3>
+          <ol><li>完成自己的個人網站</li><li>累積更多程式作品</li></ol>
+          <h3>文章分類</h3>
+          <div class="list-group">
+            <a class="list-group-item list-group-item-action" href="#daily">大學生活</a>
+            <a class="list-group-item list-group-item-action" href="#hobbies">興趣愛好</a>
+            <a class="list-group-item list-group-item-action" href="#coding">程式學習</a>
+          </div>
+        </div></div>
+      </aside>
+      <section id="contact" class="col-12 col-lg-8">
+        <div class="card blog-card"><div class="card-body">
+          <h2>Contact Me | 聯絡我</h2>
+          <p>有什麼想分享的嗎？歡迎留言給我！</p>
+          <form id="contactForm" class="contact-form">
+            <div class="row g-3">
+              <div class="col-12 col-md-6">
+                <label for="name" class="form-label">你的名字：</label>
+                <input type="text" id="name" name="name" class="form-control" placeholder="請輸入名字" required>
+              </div>
+              <div class="col-12 col-md-6">
+                <label for="email" class="form-label">電子郵件：</label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="example@email.com" required>
+              </div>
+              <fieldset class="col-12">
+                <legend class="form-label">留言主題：</legend>
+                <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="topic-chat" name="topic" value="chat" checked><label class="form-check-label" for="topic-chat">聊天交流</label></div>
+                <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="topic-coding" name="topic" value="coding"><label class="form-check-label" for="topic-coding">程式討論</label></div>
+                <div class="form-check form-check-inline"><input class="form-check-input" type="radio" id="topic-other" name="topic" value="other"><label class="form-check-label" for="topic-other">其他</label></div>
+              </fieldset>
+              <div class="col-12">
+                <label for="message" class="form-label">留言內容：</label>
+                <textarea id="message" name="message" class="form-control" rows="5" placeholder="想說什麼都可以寫在這裡..." required></textarea>
+              </div>
+              <div class="col-12"><p class="small mb-2">此表單為前端展示，不會實際傳送留言。</p><div class="d-grid gap-2 d-sm-flex"><button type="submit" class="btn btn-primary">送出留言</button><button type="reset" class="btn btn-outline-secondary">清除重填</button></div><p id="formStatus" class="small mt-3 mb-0" role="status"></p></div>
+            </div>
+          </form>
+        </div></div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer text-center">
+    <div class="container">
+      <p>© 2026 LLZ的小天地</p>
+      <p>Web Front-End Programming | HW3</p>
+      <p>Design Your Blog Supporting RWD (with Bootstrap)</p>
+      <p class="mb-0"><a href="#home">Back to Top ↑</a></p>
+    </div>
+  </footer>
+  <!-- Bootstrap JS：讓手機版導覽列可以展開及收合 -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // 前端表單展示，不將個人資料送出或寫入網址
+    const form = document.getElementById('contactForm');
+    const status = document.getElementById('formStatus');
+    form.addEventListener('submit', function (event) {
+      event.preventDefault();
+      status.textContent = '表單驗證成功！此為前端展示，留言並未實際送出。';
+    });
+    form.addEventListener('reset', function () { status.textContent = ''; });
+  </script>
+</body>
+</html>
