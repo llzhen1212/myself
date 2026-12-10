@@ -1,1 +1,429 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>學期成績計算</title>
 
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, "Microsoft JhengHei", sans-serif;
+      background: #F3F7FC;
+      color: #23466B;
+    }
+
+    .container {
+      max-width: 450px;
+      margin: 40px auto;
+      padding: 15px;
+    }
+
+    h1 {
+      text-align: center;
+      font-size: 26px;
+    }
+
+    button {
+      cursor: pointer;
+      font: inherit;
+      color: white;
+      background: #497BAD;
+      border: 1px solid #345C82;
+    }
+
+    button:hover {
+      background: #345C82;
+    }
+
+    .semester-btn {
+      width: 100%;
+      padding: 20px 10px;
+      margin-top: 5px;
+    }
+
+    .grades {
+      display: none;
+      background: #497BAD;
+      padding: 15px;
+    }
+
+    .grades label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      background: #E7F0FA;
+      padding: 10px;
+      margin-bottom: 5px;
+    }
+
+    input {
+      width: 85px;
+      padding: 6px;
+      border: 1px solid #B7D0E8;
+      font: inherit;
+    }
+
+    .buttons {
+      display: flex;
+      gap: 8px;
+      border-top: 2px solid #497BAD;
+      padding-top: 12px;
+      margin-top: 10px;
+    }
+
+    .buttons button {
+      flex: 1;
+      padding: 10px 4px;
+      border-radius: 6px;
+    }
+
+    #result {
+      background: #DDEAF6;
+      border: 1px solid #497BAD;
+      padding: 15px;
+      margin-top: 15px;
+      white-space: pre-line;
+    }
+  </style>
+</head>
+
+<body>
+
+  <main class="container">
+
+    <h1>學期成績計算</h1>
+
+    <!-- 114學年度第1學期 -->
+    <section class="semester" data-name="114學年度第1學期">
+
+      <button class="semester-btn">
+        輸入114學年度第1學期成績
+      </button>
+
+      <div class="grades">
+        <label>線性代數
+          <input type="number" min="0" max="100" step="any">
+        </label>
+
+        <label>故事閱讀與說演
+          <input type="number" min="0" max="100" step="any">
+        </label>
+
+        <label>化學與生活應用
+          <input type="number" min="0" max="100" step="any">
+        </label>
+
+        <label>基礎體育
+          <input type="number" min="0" max="100" step="any">
+        </label>
+
+        <label>資訊數學(一)
+          <input type="number" min="0" max="100" step="any">
+        </label>
+        
+        <label>計算機概論(一)
+          <input type="number" min="0" max="100" step="any">
+        </label>
+                
+        <label>程式設計
+          <input type="number" min="0" max="100" step="any">
+        </label>
+        
+        <label>設計思考與實踐
+          <input type="number" min="0" max="100" step="any">
+        </label>
+        
+        <label>閱讀與書寫(一)
+          <input type="number" min="0" max="100" step="any">
+        </label>
+        
+        <label>英文(一)
+          <input type="number" min="0" max="100" step="any">
+        </label>
+      </div>
+
+    </section>
+
+    <!-- 114學年度第2學期 -->
+    <section class="semester" data-name="114學年度第2學期">
+
+      <button class="semester-btn">
+        輸入114學年度第2學期成績
+      </button>
+
+      <div class="grades">
+
+        <!-- 修改為實際課程名稱 -->
+
+        <label>飲食文學與生活實踐
+          <input type="number" min="0" max="100" step="any">
+        </label>
+        
+        <label>走入古典音樂世界
+          <input type="number" min="0" max="100" step="any">
+        </label>
+        
+        <label>初級桌球
+          <input type="number" min="0" max="100" step="any">
+        </label>
+        
+        <label>資訊數學(二)
+          <input type="number" min="0" max="100" step="any">
+        </label>
+        
+        <label>離散數學
+          <input type="number" min="0" max="100" step="any">
+        </label>
+        
+        <label>計算機概論(二)
+          <input type="number" min="0" max="100" step="any">
+        </label>
+
+        <label>進階程式設計
+          <input type="number" min="0" max="100" step="any">
+        </label>
+
+        <label>物件導向程式設計
+          <input type="number" min="0" max="100" step="any">
+        </label>
+
+        <label>閱讀與書寫(二)
+          <input type="number" min="0" max="100" step="any">
+        </label>
+
+        <label>英文(二)
+          <input type="number" min="0" max="100" step="any">
+        </label>
+
+      </div>
+    </section>
+
+    <!-- 115學年度第1學期 -->
+    <section class="semester" data-name="115學年度第1學期">
+
+      <button class="semester-btn">
+        輸入115學年度第1學期成績
+      </button>
+
+      <div class="grades">
+
+        <label>資料結構
+          <input type="number" min="0" max="100" step="any">
+        </label>
+
+        <label>組合數學
+          <input type="number" min="0" max="100" step="any">
+        </label>
+
+        <label>互動設計入門
+          <input type="number" min="0" max="100" step="any">
+        </label>
+
+        <label>邏輯設計
+          <input type="number" min="0" max="100" step="any">
+        </label>
+
+        <label>體驗式生死關懷
+          <input type="number" min="0" max="100" step="any">
+        </label>
+
+        <label>網路通訊概論
+          <input type="number" min="0" max="100" step="any">
+        </label>
+
+        <label>網頁前端程式設計
+          <input type="number" min="0" max="100" step="any">
+        </label>
+
+      </div>
+    </section>
+
+    <!-- 115學年度第2學期 -->
+    <section class="semester" data-name="115學年度第2學期">
+
+      <button class="semester-btn">
+        輸入115學年度第2學期成績
+      </button>
+
+      <div class="grades">
+
+        <!-- 修改為實際課程名稱 -->
+
+        <label>機率與統計
+          <input type="number" min="0" max="100" step="any">
+        </label>
+
+        <label>組合語言與系統程式
+          <input type="number" min="0" max="100" step="any">
+        </label>
+
+        <label>工程數學
+          <input type="number" min="0" max="100" step="any">
+        </label>
+
+        <label>生涯規劃及職場倫理講座
+          <input type="number" min="0" max="100" step="any">
+        </label>
+
+      </div>
+    </section>
+
+    <!-- 成績計算按鈕 -->
+    <div class="buttons">
+      <button id="average">總平均</button>
+      <button id="semester-average">每學期平均</button>
+      <button id="highest-lowest">最高／最低成績</button>
+    </div>
+
+    <!-- 結果顯示區 -->
+    <div id="result" role="status">
+      計算結果將顯示於此
+    </div>
+
+  </main>
+
+  <script>
+
+    $(document).ready(function () {
+
+      // 展開或收合學期成績輸入區
+      $('.semester-btn').click(function () {
+
+        const panel = $(this).next('.grades');
+
+        $('.grades').not(panel).stop(true, true).slideUp();
+
+        panel.stop(true, true).slideToggle();
+
+      });
+
+      // 取得成績，忽略空白欄位
+      function getScores(elements) {
+
+        const scores = [];
+
+        elements.each(function () {
+
+          if ($(this).val() !== '') {
+            scores.push(Number($(this).val()));
+          }
+
+        });
+
+        return scores;
+      }
+
+      // 計算平均
+      function average(scores) {
+
+        let sum = 0;
+
+        for (let i = 0; i < scores.length; i++) {
+          sum += scores[i];
+        }
+
+        return (sum / scores.length).toFixed(2);
+      }
+
+      // 以動畫顯示結果
+      function showResult(message) {
+
+        $('#result')
+          .stop(true, true)
+          .hide()
+          .text(message)
+          .fadeIn(600);
+
+      }
+
+      // 檢查成績是否介於0～100
+      function checkScores() {
+
+        let valid = true;
+
+        $('.grades input').each(function () {
+          if (!this.validity.valid) {
+            valid = false;
+          }
+        });
+
+        if (!valid) {
+          showResult('請輸入 0～100 的有效成績。');
+        }
+
+        return valid;
+      }
+
+      // 總平均
+      $('#average').click(function () {
+
+        if (!checkScores()) return;
+
+        const scores = getScores($('.grades input'));
+
+        if (scores.length === 0) {
+          showResult('請先輸入成績。');
+          return;
+        }
+
+        showResult('總平均：' + average(scores) + ' 分');
+
+      });
+
+      // 每學期平均
+      $('#semester-average').click(function () {
+
+        if (!checkScores()) return;
+
+        let result = '';
+
+        $('.semester').each(function () {
+
+          const scores = getScores($(this).find('input'));
+
+          result += $(this).data('name') + '：';
+
+          if (scores.length > 0) {
+            result += average(scores) + ' 分\n';
+          } else {
+            result += '尚未輸入\n';
+          }
+
+        });
+
+        showResult(result);
+
+      });
+
+      // 最高及最低成績
+      $('#highest-lowest').click(function () {
+
+        if (!checkScores()) return;
+
+        const scores = getScores($('.grades input'));
+
+        if (scores.length === 0) {
+          showResult('請先輸入成績。');
+          return;
+        }
+
+        showResult(
+          '最高成績：' + Math.max(...scores) + ' 分\n' +
+          '最低成績：' + Math.min(...scores) + ' 分'
+        );
+
+      });
+
+    });
+
+  </script>
+
+</body>
+</html>
