@@ -1,0 +1,82 @@
+{
+  "name": "LLZ",
+  "university_and_major": "靜宜大學 資訊工程學系",
+  "year": "大二",
+  "identity": "大學生",
+  "introduction": "目前是一名資訊工程學系的大二學生。每天的生活大概就是上課、寫作業、研究一些感興趣的東西，然後努力不要被Deadline追著跑。",
+  "personality": [
+    "大學生",
+    "資訊工程",
+    "探索新事物",
+    "持續學習中"
+  ],
+  "hobbies": [
+    "追星",
+    "益智遊戲"
+  ],
+  "goals": [
+    "完成自己的個人網站",
+    "累積更多程式作品"
+  ],
+  "course_schedule": {
+    "semester": "115學年度第1學期",
+    "courses": [
+      {
+        "course_name": "",
+        "day": "星期一",
+        "periods": [],
+        "credits": 0
+      },
+      {
+        "course_name": "",
+        "day": "星期二",
+        "periods": [],
+        "credits": 0
+      },
+      {
+        "course_name": "",
+        "day": "星期三",
+        "periods": [],
+        "credits": 0
+      },
+      {
+        "course_name": "",
+        "day": "星期四",
+        "periods": [],
+        "credits": 0
+      },
+      {
+        "course_name": "",
+        "day": "星期五",
+        "periods": [],
+        "credits": 0
+      }
+    ]
+  },
+  "course_grades": [
+    {
+      "semester": "114學年度第1學期",
+      "course_name": "程式設計",
+      "credits": 3,
+      "grade": 85
+    },
+    {
+      "semester": "114學年度第1學期",
+      "course_name": "微積分",
+      "credits": 3,
+      "grade": 82
+    },
+    {
+      "semester": "114學年度第2學期",
+      "course_name": "物件導向程式設計",
+      "credits": 3,
+      "grade": 90
+    },
+    {
+      "semester": "114學年度第2學期",
+      "course_name": "離散數學",
+      "credits": 3,
+      "grade": 88
+    }
+  ]
+}
